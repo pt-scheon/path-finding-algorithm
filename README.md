@@ -1,0 +1,29 @@
+# Path Finding Algorithm
+
+Shortest-path programs in C, built up step by step, from a general
+Dijkstra's algorithm to a full campus route finder.
+
+## How to run
+
+```bash
+gcc -Wall -o dijkstra dijkstra.c
+./dijkstra
+```
+
+## How Dijkstra's algorithm works
+
+1. Set every place's distance to infinity, except the start, which is 0.
+2. Pick the closest place that isn't finished yet and mark it finished.
+3. For each road out of it, check whether going through it gives a shorter
+   distance to the place on the other end. If so, save the new distance and
+   remember where it came from.
+4. Repeat until every reachable place is finished, then follow the
+   "came from" links backwards from the end to get the route.
+
+## Log
+
+| Day | File | What it does |
+|---|---|---|
+| 1 | `dijkstra.c` | Enter your own map of places and roads, then find the shortest route between any two, printing each step |
+
+More programs are added day by day.
