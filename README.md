@@ -10,6 +10,13 @@ gcc -Wall -o dijkstra dijkstra.c
 ./dijkstra
 ```
 
+Every file runs the same way, for example:
+
+```bash
+gcc -Wall -o campus_map campus_map.c
+./campus_map
+```
+
 ## How Dijkstra's algorithm works
 
 1. Set every place's distance to infinity, except the start, which is 0.
@@ -25,5 +32,6 @@ gcc -Wall -o dijkstra dijkstra.c
 | Day | File | What it does |
 |---|---|---|
 | 1 | `dijkstra.c` | Enter your own map of places and roads, then find the shortest route between any two, printing each step |
+| 2 | `campus_map.c` | Same algorithm with a campus map built in (60 places, 66 roads), so you only enter start and end |
 
 More programs are added day by day.
