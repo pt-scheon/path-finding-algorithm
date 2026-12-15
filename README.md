@@ -33,5 +33,6 @@ gcc -Wall -o campus_map campus_map.c
 |---|---|---|
 | 1 | `dijkstra.c` | Enter your own map of places and roads, then find the shortest route between any two, printing each step |
 | 2 | `campus_map.c` | Same algorithm with a campus map built in (60 places, 66 roads), so you only enter start and end |
+| 3 | `campus_path.c` | Nirma University campus route finder: named buildings and junctions, updated road distances, `list` to see all places, and walking time |
 
 More programs are added day by day.
